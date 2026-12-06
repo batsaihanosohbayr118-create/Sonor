@@ -1,1 +1,1 @@
-# medee.mn
+# sonor.mn
